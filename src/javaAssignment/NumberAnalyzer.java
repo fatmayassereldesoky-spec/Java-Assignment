@@ -2,6 +2,10 @@ package javaAssignment;
 
 import java.util.Scanner;
 
+/**
+ * A menu-driven application that performs basic
+ * number analysis and arithmetic operations.
+ */
 public class NumberAnalyzer {
 
     /**
@@ -100,15 +104,36 @@ public class NumberAnalyzer {
 
                 case 3:
                     System.out.print("Enter a number: ");
+
+                    if (!scanner.hasNextInt()) {
+                        System.out.println("Invalid Number");
+                        scanner.next();
+                        break;
+                    }
+
                     int number = scanner.nextInt();
                     System.out.println(checkNumberType(number));
                     break;
 
                 case 4:
                     System.out.print("Enter first number: ");
+
+                    if (!scanner.hasNextInt()) {
+                        System.out.println("Invalid Number");
+                        scanner.next();
+                        break;
+                    }
+
                     int number1 = scanner.nextInt();
 
                     System.out.print("Enter second number: ");
+
+                    if (!scanner.hasNextInt()) {
+                        System.out.println("Invalid Number");
+                        scanner.next();
+                        break;
+                    }
+
                     int number2 = scanner.nextInt();
 
                     System.out.println("Sum = " +
